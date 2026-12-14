@@ -159,3 +159,4 @@ NovaAI/
 ├── frontend-streamlit/  app.py + api.py
 └── scripts/       setup / run / test scripts for PowerShell
 ```
+# Streamlit_Ai
