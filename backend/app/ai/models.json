@@ -1,0 +1,28 @@
+{
+  "_note": "Edit this file to add or change models. You can also point MODELS_FILE in .env at your own copy. The app can also fetch the live model list from each provider (Settings > Models > Refresh).",
+  "openai": {
+    "label": "OpenAI",
+    "chat": ["gpt-4o-mini", "gpt-4o"],
+    "image": ["gpt-image-1", "dall-e-3"]
+  },
+  "gemini": {
+    "label": "Google Gemini",
+    "chat": ["gemini-2.5-flash", "gemini-2.5-pro"],
+    "image": ["gemini-2.5-flash-image"]
+  },
+  "claude": {
+    "label": "Anthropic Claude",
+    "chat": ["claude-sonnet-5-5", "claude-haiku-5-5", "claude-opus-5-5"],
+    "image": []
+  },
+  "groq": {
+    "label": "Groq",
+    "chat": ["llama-3.3-70b-versatile", "llama-3.1-8b-instant"],
+    "image": []
+  },
+  "ollama": {
+    "label": "Ollama (local)",
+    "chat": ["llama3.2"],
+    "image": []
+  }
+}
