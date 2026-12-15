@@ -28,15 +28,19 @@ def guard(fn, *a, **k):
 def login_screen():
     st.title("✦ Nova AI Workspace")
     st.caption("Sign in with the same account you use in the React app. New here? Create your account in the React app first (it verifies your email and phone).")
-    method = st.radio("Sign in with", ["email", "phone"], horizontal=True)
-    ident = st.text_input("Email address" if method == "email" else "Phone number (+919876543210)")
-    if st.button("Send code", disabled=not ident):
+
+method = st.radio("Sign in with", ["email", "phone"], horizontal=True)
+
+ident = st.text_input("Email address" if method == "email" else "Phone number (+919876543210)")
+
+if st.button("Send login OTP"):
     r = guard(post, "/auth/login/request", {
         "method": method,
         "identifier": ident
     })
 
     if r:
+        # Keep your existing code here
         st.session_state["otp_sent"] = (method, ident)
         if r.get("demo_code"):
             st.success(f"Your Demo OTP is: {r['demo_code']}")

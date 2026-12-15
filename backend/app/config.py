@@ -51,7 +51,7 @@ class Settings(BaseSettings):
     otp_max_per_hour: int = 5
 
     # --- uploads / voice ---
-    max_upload_mb: int = 10
+    max_upload_mb: int = 200
     stt_provider: str = "groq"             # groq | openai
     stt_model_groq: str = "whisper-large-v3-turbo"
     stt_model_openai: str = "whisper-1"
